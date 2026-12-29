@@ -18,7 +18,7 @@
 
 I'm a software engineer at Google, where I work on [Jujutsu (jj)](https://github.com/jj-vcs/jj), an open-source version control system, and the infrastructure that runs it at Google scale.
 
-I like problems where systems, machine learning and math meet. I studied Software Engineering at the University of Waterloo.
+I like problems where systems, machine learning and math meet. I've worked on ML compilers, model training and deployment, and large-scale build infrastructure. I studied Software Engineering at the University of Waterloo.
 
 ## What am I doing?
 
