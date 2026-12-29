@@ -16,32 +16,25 @@
   <img src="assets/email.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="mailto:rayaq.siddiqui@uwaterloo.ca">Email</a>
 </p>
 
-I am <b>Rayaq Siddiqui</b>. I am a Software Engineer at Google and alum of the Software Engineering program at the University of Waterloo. My experience spans compilers and low-level systems, machine learning training, optimization and deployment, and large-scale build and version control infrastructure.
+I'm a software engineer at Google, where I work on [Jujutsu (jj)](https://github.com/jj-vcs/jj), an open-source version control system, and the infrastructure that runs it at Google scale.
 
-I love programming and mathematics.
+I like problems where systems, machine learning and math meet. I studied Software Engineering at the University of Waterloo.
 
 ## What am I doing?
 
 ### 👨‍💻 Currently, I am
 
-- Software Engineering @ [Google](https://github.com/google)
+- Software Engineer @ [Google](https://github.com/google)
 
 ### 💻 Recently, I have
 
-- Software Engineering Intern @ [Google](https://github.com/google)
-- Machine Learning Compiler Intern @ [d-Matrix](https://www.d-matrix.ai/)
-- Machine Learning Developer Intern @ [IBM](https://github.com/IBM)
-- Machine Learning Developer Intern @ [BlackBerry](https://www.blackberry.com/us/en)
-
-
-### 🖥️ Previously, I have
-
-- Machine Learning Developer @ Watolink
-- Software Engineering Intern @ Royal Bank of Canada (RBC)
-- Technical Project Manager @ Wat.AI
-- Research @ ProjectX (affiliated with University of Waterloo)
-- Software Engineer Intern @ Polar/Nova
+- Software Engineer Intern @ [Google](https://github.com/google)
+- Machine Learning Compiler Engineer Intern @ [d-Matrix](https://www.d-matrix.ai/)
+- Machine Learning Engineer Intern @ [IBM](https://github.com/IBM)
+- Machine Learning Engineer Intern @ [BlackBerry](https://www.blackberry.com/us/en)
+- Software Engineer Intern @ Royal Bank of Canada (RBC)
+- Software Engineer Intern @ Polar (now Nova)
 
 ## Projects
 
-Feel free to checkout some of my projects pinned below!
+Feel free to check out some of my projects pinned below!
