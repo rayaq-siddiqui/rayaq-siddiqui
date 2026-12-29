@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="assets/linkedin.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="https://www.linkedin.com/in/rayaq-siddiqui/">LinkedIn</a>&nbsp;
-  <img src="assets/email.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="mailto:rayaq.siddiqui@uwaterloo.ca">Email</a>
+  <img src="assets/email.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="mailto:rayaq05@hotmail.com">Email</a>
 </p>
 
 I'm a software engineer at Google, where I work on [Jujutsu (jj)](https://github.com/jj-vcs/jj), the open-source version control system that is now Google's official VCS, and the infrastructure that runs it at Google scale.
