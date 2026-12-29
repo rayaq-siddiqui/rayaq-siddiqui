@@ -12,15 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rayaq.siddiqui@uwaterloo.ca">
-    <img img src="https://img.shields.io/badge/gmail-%23EA4335.svg?style=plastic&logo=gmail&logoColor=white" alt="Mail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/rayaq-siddiqui/">
-    <img src="https://img.shields.io/badge/linkedin-%230A66C2.svg?style=plastic&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/rayaq-siddiqui">
-    <img src="https://komarev.com/ghpvc/?username=rayaq-siddiqui&label=Profile%20views&color=0e75b6&style=flat" alt="rayaq-siddiqui" />
-  </a>
+  <img src="assets/linkedin.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="https://www.linkedin.com/in/rayaq-siddiqui/">LinkedIn</a>&nbsp;
+  <img src="assets/email.svg" width="20" align="absmiddle" alt="" />&nbsp;<a href="mailto:rayaq.siddiqui@uwaterloo.ca">Email</a>
 </p>
 
 I am <b>Rayaq Siddiqui</b>. I am a Software Engineer at Google and alum of the Software Engineering program at the University of Waterloo. My experience spans compilers and low-level systems, machine learning training, optimization and deployment, and large-scale build and version control infrastructure.
